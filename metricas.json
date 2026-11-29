@@ -1,6 +1,6 @@
 {
  "conta": "nudge.saude",
- "lido_em": "2026-11-28T17:47:59.238261+00:00",
+ "lido_em": "2026-11-29T18:15:11.175085+00:00",
  "seguidores": 27,
  "historico": [
   {
@@ -67,9 +67,44 @@
    "dia": "2026-11-28",
    "seguidores": 27,
    "posts": 38
+  },
+  {
+   "dia": "2026-11-29",
+   "seguidores": 27,
+   "posts": 39
   }
  ],
  "posts": [
+  {
+   "id": "18292152982293441",
+   "data": "2026-11-29T02:32:18+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/DgTw21TzgQb/",
+   "legenda": "Dieta mediterrânea com azeite ou castanhas: cerca de 30% menos infartos e AVCs.  O PREDIME",
+   "curtidas": 2,
+   "comentarios": 0,
+   "pelo_robo": true,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvos": null,
+   "compartilhamentos": null,
+   "seguiram": null
+  },
+  {
+   "id": "17946514776388355",
+   "data": "2026-11-28T21:25:58+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/DgTNzIHhqdF/",
+   "legenda": "Mais de 5 lances de escada por dia. Seu coração agradece.  Pesquisadores acompanharam 458 ",
+   "curtidas": 1,
+   "comentarios": 0,
+   "pelo_robo": true,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvos": null,
+   "compartilhamentos": null,
+   "seguiram": null
+  },
   {
    "id": "18103981739641700",
    "data": "2026-11-27T22:51:34+0000",
