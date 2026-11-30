@@ -1,6 +1,6 @@
 {
  "conta": "nudge.saude",
- "lido_em": "2026-11-29T18:15:11.175085+00:00",
+ "lido_em": "2026-11-30T22:55:07.938024+00:00",
  "seguidores": 27,
  "historico": [
   {
@@ -72,9 +72,44 @@
    "dia": "2026-11-29",
    "seguidores": 27,
    "posts": 39
+  },
+  {
+   "dia": "2026-11-30",
+   "seguidores": 27,
+   "posts": 40
   }
  ],
  "posts": [
+  {
+   "id": "17912994933666532",
+   "data": "2026-11-30T01:31:43+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/DgWOugkBzmP/",
+   "legenda": "Dormir até tarde no domingo não apaga a semana mal dormida.  Pesquisadores acompanharam po",
+   "curtidas": 2,
+   "comentarios": 0,
+   "pelo_robo": true,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvos": null,
+   "compartilhamentos": null,
+   "seguiram": null
+  },
+  {
+   "id": "18096946394675528",
+   "data": "2026-11-29T19:12:59+0000",
+   "tipo": "FEED",
+   "link": "https://www.instagram.com/p/DgVjbMbjY2m/",
+   "legenda": "Dormir até tarde no domingo não apaga a semana mal dormida.  Pesquisadores acompanharam po",
+   "curtidas": 2,
+   "comentarios": 0,
+   "pelo_robo": true,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvos": null,
+   "compartilhamentos": null,
+   "seguiram": null
+  },
   {
    "id": "18292152982293441",
    "data": "2026-11-29T02:32:18+0000",
