@@ -1,6 +1,6 @@
 {
  "conta": "nudge.saude",
- "lido_em": "2026-11-30T22:55:07.938024+00:00",
+ "lido_em": "2026-12-02T07:14:06.654540+00:00",
  "seguidores": 27,
  "historico": [
   {
@@ -77,9 +77,44 @@
    "dia": "2026-11-30",
    "seguidores": 27,
    "posts": 40
+  },
+  {
+   "dia": "2026-12-02",
+   "seguidores": 27,
+   "posts": 41
   }
  ],
  "posts": [
+  {
+   "id": "18054916502813992",
+   "data": "2026-11-30T23:45:45+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/DgYnYyHhAUE/",
+   "legenda": "44% menos risco de morte para quem fazia 2 horas por semana de voluntariado depois dos 50.",
+   "curtidas": 2,
+   "comentarios": 0,
+   "pelo_robo": true,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvos": null,
+   "compartilhamentos": null,
+   "seguiram": null
+  },
+  {
+   "id": "17987141750898562",
+   "data": "2026-11-30T23:45:08+0000",
+   "tipo": "FEED",
+   "link": "https://www.instagram.com/p/DgYnWI3jZjo/",
+   "legenda": "44% menos risco de morte para quem fazia 2 horas por semana de voluntariado depois dos 50.",
+   "curtidas": 2,
+   "comentarios": 0,
+   "pelo_robo": true,
+   "alcance": null,
+   "visualizacoes": null,
+   "salvos": null,
+   "compartilhamentos": null,
+   "seguiram": null
+  },
   {
    "id": "17912994933666532",
    "data": "2026-11-30T01:31:43+0000",
@@ -971,7 +1006,7 @@
    "tipo": "FEED",
    "link": "https://www.instagram.com/p/DfIQzZjCGDr/",
    "legenda": "Um nudge por dia. Sempre com a fonte.  Nudge é um empurrãozinho: uma ajuda para decidir me",
-   "curtidas": 12,
+   "curtidas": 13,
    "comentarios": 0,
    "pelo_robo": false,
    "alcance": null,
