@@ -1,6 +1,6 @@
 {
  "conta": "nudge.saude",
- "lido_em": "2026-12-04T18:20:26.162750+00:00",
+ "lido_em": "2026-12-05T18:23:31.952462+00:00",
  "seguidores": 26,
  "historico": [
   {
@@ -90,6 +90,11 @@
   },
   {
    "dia": "2026-12-04",
+   "seguidores": 26,
+   "posts": 41
+  },
+  {
+   "dia": "2026-12-05",
    "seguidores": 26,
    "posts": 41
   }
