@@ -1,6 +1,6 @@
 {
  "conta": "nudge.saude",
- "lido_em": "2026-12-10T00:20:46.610616+00:00",
+ "lido_em": "2026-12-11T02:53:03.616456+00:00",
  "seguidores": 28,
  "historico": [
   {
@@ -117,6 +117,11 @@
    "dia": "2026-12-10",
    "seguidores": 28,
    "posts": 41
+  },
+  {
+   "dia": "2026-12-11",
+   "seguidores": 28,
+   "posts": 41
   }
  ],
  "posts": [
@@ -171,7 +176,7 @@
    "tipo": "FEED",
    "link": "https://www.instagram.com/p/DgVjbMbjY2m/",
    "legenda": "Dormir até tarde no domingo não apaga a semana mal dormida.  Pesquisadores acompanharam po",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0,
    "pelo_robo": true,
    "alcance": null,
